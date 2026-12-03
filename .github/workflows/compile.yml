@@ -1,0 +1,78 @@
+name: Decrypt and Compile
+
+on:
+  push:
+    paths:
+      - '**.enc' # Só roda quando arquivos criptografados chegarem
+
+jobs:
+  compile:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Public Repo
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Install Tools
+        run: |
+          pip install nuitka zstandard
+          npm install -g javascript-obfuscator
+
+      - name: Decrypt
+        run: |
+          # Descriptografa todos os arquivos .enc de volta para o original
+          find . -name "*.enc" | while read file; do
+            # Tira a extensão .enc no final
+            original="${file%.enc}"
+            # Descriptografa
+            openssl enc -d -aes-256-cbc -salt -pbkdf2 -in "$file" -out "$original" -k "${{ secrets.AES_KEY }}"
+            rm "$file" # Apaga o .enc
+          done
+
+      - name: Compile Server with Nuitka
+        run: |
+          cd server
+          # Compila o server.py, standalone para não precisar de python instalado
+          python -m nuitka --standalone --remove-output server.py
+          cd ..
+
+      - name: Obfuscate Client JS
+        run: |
+          cd client/js
+          # Ofusca todos os JS do cliente
+          javascript-obfuscator . --output . --compact true --control-flow-flattening true --dead-code-injection true --string-array true
+          cd ../..
+
+      - name: Package Final Build
+        run: |
+          # Remove o código-fonte do python original (deixa só o compilado)
+          rm server/server.py
+          
+          # Cria o .tar.gz final
+          mkdir ArbyVoxelArena
+          mv client ArbyVoxelArena/
+          mv server ArbyVoxelArena/
+          
+          tar -czvf ArbyVoxelArena.tar.gz ArbyVoxelArena
+          
+          # Limpa a pasta para o repo público ficar limpo de novo
+          rm -rf ArbyVoxelArena client server README.md
+
+      - name: Create Release
+        uses: softprops/action-gh-release@v1
+        with:
+          files: ArbyVoxelArena.tar.gz
+          tag_name: "build-${{ github.run_number }}"
+          name: "Arby Voxel Arena - Build ${{ github.run_number }}"
+          body: "Build compilada nativamente e protegida. Baixe o .tar.gz abaixo."
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
