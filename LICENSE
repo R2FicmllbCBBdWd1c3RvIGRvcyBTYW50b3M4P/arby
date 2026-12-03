@@ -1,0 +1,76 @@
+================================================================================
+LICENÇA DE USO ESTRITAMENTE RESTRITO, PROPRIEDADE INTELECTUAL E TERMOS DE PROTEÇÃO LEGAL
+================================================================================
+
+Copyright (c) 2024 - Todos os direitos reservados.
+Proprietário: [SEU NOME OU NOME DA SUA EMPRESA/PROJETO]
+Data de Vigência: [DATA DE HOJE]
+
+AVISO LEGAL IMPORTANTE: LEIA ATENTAMENTE ANTES DE ACESSAR, BAIXAR, CLONAR, COMPILAR OU UTILIZAR QUALQUER ARQUIVO DESTE REPOSITÓRIO. O ACESSO A ESTE CÓDIGO-FONTE IMPLICA NA ACEITAÇÃO INTEGRAL E IRRESTRITA DESTES TERMOS. SE VOCÊ NÃO CONCORDAR COM QUALQUER CLÁUSULA DESTE DOCUMENTO, VOCÊ DEVE IMEDIATAMENTE CESSAIR O USO E APAGAR TODOS OS ARQUIVOS BAIXADOS.
+
+--------------------------------------------------------------------------------
+1. DEFINIÇÕES E ESCOPO DE PROTEÇÃO
+--------------------------------------------------------------------------------
+1.1. "Software" ou "Obra": Refere-se a todo e qualquer material contido neste repositório, incluindo, mas não se limitando a: código-fonte (Python, JavaScript, HTML, CSS), arquivos compilados (pasta dist/), lógica de servidor, sistemas de física, design de interface (UI/UX), assets, texturas, modelos 3D, documentação, algoritmos de rede (WebSocket), scripts de automação (build.py, dev.py), e qualquer propriedade intelectual associada ao projeto "Arby Voxel Arena".
+1.2. "Proprietário": Refere-se ao criador e detentor exclusivo dos direitos autorais, patrimoniais e intelectuais sobre o Software.
+1.3. "Usuário": Qualquer pessoa física ou jurídica que acesse, visualize ou interaja com este repositório ou com o Software.
+
+--------------------------------------------------------------------------------
+2. CONCESSÃO RESTRITA DE USO (CANAL EXCLUSIVO)
+--------------------------------------------------------------------------------
+2.1. A permissão de uso deste Software é concedida de forma ESTRITAMENTE LIMITADA, REVOGÁVEL, NÃO EXCLUSIVA E INTRANSFERÍVEL.
+2.2. O USO DO SOFTWARE É PERMITIDO SOMENTE ATRAVÉS DOS MEIOS, PLATAFORMAS, SERVIDORES E CANAIS OFICIAIS PROPORCIONADOS PELO PROPRIETÁRIO. 
+2.3. É expressamente proibido hospedar, rodar, distribuir ou disponibilizar instâncias deste Software em servidores públicos ou privados, redes locais, ou qualquer infraestrutura que não seja de propriedade ou controle direto do Proprietário, sem autorização prévia por escrito.
+2.4. O Usuário não adquire qualquer direito de propriedade sobre o Software, apenas uma licença de execução limitada aos termos aqui descritos.
+
+--------------------------------------------------------------------------------
+3. PROIBIÇÕES ABSOLUTAS (O QUE VOCÊ NÃO PODE FAZER)
+--------------------------------------------------------------------------------
+Qualquer violação das cláusulas abaixo sujeitará o infrator às penalidades civis e criminais cabíveis:
+
+3.1. DISTRIBUIÇÃO E CÓPIA: É terminantemente proibida a distribuição, compartilhamento, publicação, venda, sublicenciamento, aluguel ou doação do Software ou de qualquer parte dele, seja em formato de código-fonte ou compilado (pasta dist/), em qualquer meio físico ou digital, sem permissão expressa do Proprietário.
+3.2. ROUBO DE DADOS E SCRAPING: É terminantemente proibido o uso de bots, scrapers, crawlers ou qualquer técnica para extrair, minar, coletar, armazenar ou roubar dados, código, estatísticas de jogadores, ou qualquer informação contida neste repositório ou gerada pelo Software. O desvio, vazamento ou uso indevido de dados de usuários acarretará em processo por danos morais e materiais.
+3.3. ENGENHARIA REVERSA: É proibido modificar, descompilar, desmontar, descriptografar, fazer engenharia reversa, ou criar obras derivadas baseadas neste Software.
+3.4. BURLAR PROTEÇÕES: É proibido contornar ou tentar burlar qualquer mecanismo de segurança, autenticação (API), sistema de economia (K₽), ou controle de acesso implementado no Software.
+3.5. USO COMERCIAL: É proibido utilizar este Software ou qualquer parte de sua lógica para fins comerciais (venda de skins, monetização, anúncios) sem um contrato de licenciamento comercial específico.
+
+--------------------------------------------------------------------------------
+4. PROPRIEDADE INTELECTUAL E DIREITOS AUTORAIS
+--------------------------------------------------------------------------------
+4.1. O Software é protegido pelas leis nacionais e internacionais de direitos autorais (incluindo a Lei nº 9.610/98 no Brasil), leis de propriedade industrial, segredos de negócio e tratados internacionais.
+4.2. Todos os direitos, títulos e interesses sobre o Software, incluindo logotipos, nomes comerciais ("Arby Voxel Arena"), e a arquitetura do sistema são de propriedade exclusiva do Proprietário.
+4.3. A cópia não autorizada deste material constitui crime de violação de direito autoral, podendo acarretar em sanções civis e criminais, incluindo indenização por perdas e danos.
+
+--------------------------------------------------------------------------------
+5. CONSEQUÊNCIAS LEGAIS E PENALIDADES (MEDIDAS CABÍVEIS)
+--------------------------------------------------------------------------------
+5.1. O USUÁRIO DECLARA ESTAR CIENTE DE QUE QUALQUER ATO DE DISTRIBUIÇÃO NÃO AUTORIZADA, ROUBO DE CÓDIGO, ROUBO DE DADOS, OU VIOLAÇÃO DESTES TERMOS ACARRETARÁ IMEDIATAMENTE EM:
+    a) Ações judiciais cíveis para reparação de danos morais e materiais, com pedido de lucros cessantes e danos emergentes;
+    b) Medidas cautelares para apreensão imediata do código e bloqueio de contas e servidores que estejam utilizando o Software ilegalmente;
+    c) Notificações extrajudiciais e processos criminais por violação de direitos autorais (Art. 184 do Código Penal) e crimes cibernéticos (Lei nº 12.737/2012);
+    d) Responsabilização por concorrência desleal e apropriação indevida de segredo comercial.
+5.2. O Proprietário reserva-se o direito de rastrear e monitorar o uso de seu código. Qualquer fork não autorizado ou fork que vise burlar estas regras será reportado imediatamente às autoridades e ao suporte do GitHub (ou plataforma equivalente) para remoção por DMCA (Digital Millennium Copyright Act).
+
+--------------------------------------------------------------------------------
+6. ISENÇÃO DE GARANTIAS E LIMITAÇÃO DE RESPONSABILIDADE
+--------------------------------------------------------------------------------
+6.1. O SOFTWARE É FORNECIDO "COMO ESTÁ" (AS IS), SEM GARANTIA DE QUALQUER TIPO, EXPRESSA OU IMPLÍCITA, INCLUINDO, MAS NÃO SE LIMITANDO A, GARANTIAS DE COMERCIALIZAÇÃO, ADEQUAÇÃO A UM DETERMINADO FIM OU NÃO VIOLAÇÃO.
+6.2. EM NENHUM CASO O PROPRIETÁRIO SERÁ RESPONSÁVEL POR QUAISQUER RECLAMAÇÕES, DANOS OU OUTRAS RESPONSABILIDADES, SEJA EM AÇÃO DE CONTRATO, ATO ILÍCITO OU DE OUTRA FORMA, DECORRENTES DE, OU EM CONEXÃO COM O SOFTWARE OU O USO OU OUTRAS NEGOCIAÇÕES NO SOFTWARE.
+6.3. O USUÁRIO ASSUME TOTAL RESPONSABILIDADE POR QUALQUER DANO CAUSADO À SUA MÁQUINA OU REDE PELO USO INDEVIDO OU MODIFICAÇÃO DESTE CÓDIGO.
+
+--------------------------------------------------------------------------------
+7. RESCISÃO E REVOGAÇÃO
+--------------------------------------------------------------------------------
+7.1. Esta licença é válida até que seja rescindida. O Proprietário pode rescindir e revogar seu direito de uso a qualquer momento, sem aviso prévio, se você violar qualquer termo desta licença.
+7.2. Após a rescisão, você deve cessar todo o uso do Software e destruir todas as cópias, em formato eletrônico ou impresso.
+
+--------------------------------------------------------------------------------
+8. DISPOSIÇÕES GERAIS E FORO
+--------------------------------------------------------------------------------
+8.1. Este documento constitui o acordo integral entre as partes em relação ao Software.
+8.2. Se qualquer disposição desta licença for considerada inválida ou inexequível, as demais disposições permanecerão em pleno vigor e efeito.
+8.3. Qualquer disputa judicial oriunda deste documento ou do uso do Software será resolvida no foro da comarca do domicílio do Proprietário, com renúncia expressa a qualquer outro foro, por mais privilegiado que seja.
+
+================================================================================
+AO USAR ESTE SOFTWARE VOCÊ CONCORDA QUE O ACESSO É UM PRIVILÉGIO CONCEDIDO PELO PROPRIETÁRIO E QUE QUALQUER VIOLAÇÃO SERÁ TRATADA COM O RIGOR MÁXIMO DA LEI.
+================================================================================
